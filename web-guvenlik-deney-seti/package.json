@@ -1,0 +1,28 @@
+{
+  "name": "web-guvenlik-deney-seti",
+  "version": "2.0.0",
+  "description": "Web Teknolojileri dersi: kriptografi, TLS, sertifika, session ve cookie güvenliği deney seti",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "d1": "node deneyler/01-hash.js",
+    "d2": "node deneyler/02-parola.js",
+    "d3": "node deneyler/03-simetrik.js",
+    "d4": "node deneyler/04-asimetrik.js",
+    "d5": "node deneyler/05-hmac-cookie.js",
+    "d6": "node deneyler/06-tls-incele.js",
+    "d7": "node deneyler/07-sertifika-zinciri.js",
+    "saldirgan": "node uygulama/saldirgan.js",
+    "guvensiz": "node uygulama/app.js guvensiz",
+    "guvenli": "node uygulama/app.js guvenli",
+    "guvenli-https": "node uygulama/app.js guvenli --https",
+    "kontrol": "node kontrol/otomatik-test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "selfsigned": "^5.5.0"
+  }
+}
